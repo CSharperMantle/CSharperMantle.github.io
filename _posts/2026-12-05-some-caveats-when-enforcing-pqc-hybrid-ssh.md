@@ -6,7 +6,7 @@ lang: en
 tags: topic:misc cryptography
 ---
 
-In light of a very recent [NSA advisory](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF) and [an analysis by Filippo Valsorda](https://words.filippo.io/nsa-advisory/), I'm rotating SSH keys and enforcing <abbr title="Post-Quantum Cryptography">PQC</abbr>-hybrid algorithms in <abbr title="Secure Shell">SSH</abbr> connections. It turns out not to be so straightforward.
+In light of a very recent [NSA advisory](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF) and [an analysis by Filippo Valsorda](https://words.filippo.io/nsa-advisory/), I'm rotating <abbr title="Secure Shell">SSH</abbr> keys and enforcing <abbr title="Post-Quantum Cryptography">PQC</abbr>-hybrid algorithms in <abbr title="Secure Shell">SSH</abbr> connections. It turns out not to be so straightforward.
 
 ## Key algorithm
 
