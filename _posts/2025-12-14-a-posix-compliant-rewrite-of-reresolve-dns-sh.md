@@ -59,7 +59,7 @@ process_peer() {
         return 0
     fi
     if [ $(( $(date +%s) - $(echo "$handshake_line" | awk '{print $2}') )) -gt 135 ]; then
-        wg set "$INTERFACE" peer "$PUBLIC_KEY" ENDPOINT "$ENDPOINT"
+        wg set "$INTERFACE" peer "$PUBLIC_KEY" endpoint "$ENDPOINT"
     fi
     reset_peer_section
 }
@@ -79,8 +79,8 @@ while read -r line || [ -n "$line" ]; do
     else
         raw_value=''
     fi
-    key=$(lower "$(trim "$raw_key")")
-    value=$(trim "$raw_value")
+    key="$(lower "$(trim "$raw_key")")"
+    value="$(trim "$raw_value")"
 
     case "$key" in
         "["*) 
@@ -122,3 +122,7 @@ The first two have all the modern amenities available, so I deployed reresolve-d
 The original reresolve-dns.sh uses quite a lot of Bash features. I also don't want to break the embedded firmware immutability yet once more, so a rewrite seems natural.
 
 After completing the first draft, I tested it on my OpenWrt box. It didn't work as expected, for the [BusyBox tr(1)](https://busybox.net/downloads/BusyBox.html#:~:text=tr%20[-cds]%20STRING1%20[STRING2]) utility came with my OpenWrt distro can't recognize character classes (like `[:upper:]`). In fact, it does have such feature in its source code, but [it's disabled on OpenWrt builds](https://github.com/openwrt/openwrt/blob/ff4546093e0146654007d71a2cc37034fe9f633e/package/utils/busybox/Config-defaults.in#L871-L873). Breaking immutability and installing [coreutils-tr](https://openwrt.org/packages/pkgdata/coreutils-tr) resolves this issue.
+
+---
+
+**Edit (2026-12-04):** Fixed various quoting bugs.
