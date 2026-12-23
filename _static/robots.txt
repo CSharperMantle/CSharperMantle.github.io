@@ -1,6 +1,10 @@
 ---
 ---
 
+User-agent: anthropic-ai
+User-agent: ClaudeBot
+Disallow: /
+
 User-agent: *
 Allow: /
 

@@ -44,8 +44,8 @@ I am Rong "Mantle" Bao, a senior-year Computer Science undergraduate at Hangzhou
 * **Low-level work.** Interested in x86-64 assembly, RISC-V/LoongArch <abbr title="Instruction Set Architecture">ISA</abbr>s, and microarch implementation
 * **Compilers and toolchains.** [Mozilla Level 3 Commit Access](https://bugzilla.mozilla.org/user_profile?user_id=774743), [LLVM Committer](https://github.com/llvm/llvm-project/pulls?q=author%3ACSharperMantle+sort%3Aupdated-desc+is%3Apr). Active maintainer of SpiderMonkey's RISC-V and LoongArch <abbr title="Just-In-Time">JIT</abbr> backends
 
-<details id="details-ai-attitudes">
-  <summary>My attitudes towards <abbr title="Artificial Intelligence">AI</abbr></summary>
+<details id="details-ai-attitude">
+  <summary>My attitude towards <abbr title="Artificial Intelligence">AI</abbr></summary>
   <ul>
     <li><span>Machine learning problems are analytical and statistical problems.</span></li>
     <li><span>Neural networks are good at discovering patterns not obvious to traditional approaches.</span></li>
