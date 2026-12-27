@@ -3,6 +3,8 @@ layout: post
 title: Say no to Anthropic, leecher of human intelligence
 date: 2026-12-23T13:54:21+08:00
 lang: en
+description: >-
+    Of course tech monopolies are no saints, but this one is despicable.
 tags: topic:site announcement
 ---
 
@@ -10,7 +12,7 @@ I've always kept a skeptical-optimistic attitude towards large language models a
 
 > * LLMs are trained on humanity's collective knowledge. Human labor and intellectual rights must be honored and respected.[^0]
 
-Recently, Anthropic, one of the most famous US large language model providers, has been in the spotlight for quite some dramas. From [*Why This Exists*](https://github.com/the-shop/mitnc#why-this-exists) of [*MIT + NO CLAUDE License*](https://github.com/the-shop/mitnc):
+Recently, Anthropic, one of the most (in)famous US large language model providers, has been in the spotlight for quite some dramas. From [*Why This Exists*](https://github.com/the-shop/mitnc#why-this-exists) of [*MIT + NO CLAUDE License*](https://github.com/the-shop/mitnc):
 
 > On December 18, 2026, Anthropic announced ([*Expanding our safeguards on AI research*](https://www.anthropic.com/news/expanding-safeguards-ai-research)) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.
 > 
