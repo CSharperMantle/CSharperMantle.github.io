@@ -154,5 +154,5 @@ tags: topic:misc non-technical
     <figcaption>高炉改造流程，画在草坪南端的一个小牌子上。</figcaption>
 </figure>
 
-[^0]: https://www.archiposition.com/items/20240329100147
-[^1]: https://www.hangzhou.gov.cn/col/col812262/art/2025/art_4f82e6df7e1b441b8d8367b0e68ede63.html
+[^0]: <https://www.archiposition.com/items/20240329100147>
+[^1]: <https://www.hangzhou.gov.cn/col/col812262/art/2025/art_4f82e6df7e1b441b8d8367b0e68ede63.html>
