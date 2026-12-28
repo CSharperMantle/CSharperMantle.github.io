@@ -111,7 +111,7 @@ tags: topic:misc non-technical
     <figcaption>观光小火车。当时并不在运营时间。</figcaption>
 </figure>
 
-继续沿铁路前行，可以来到公园的东北角，此处是白塔的所在地。广场边缘立有一块碑，记载白塔、铁路与公园的历史沿革。互联网上未能找到碑文的电子版，故手工抄录、断句、注释如下。
+继续沿铁路前行，可以来到公园的东北角，此处是白塔的所在地。广场边缘立有一块碑，记载白塔、铁路与公园的历史沿革。互联网上未能找到碑文的电子版，故手工抄录、断句、注释如下。如有错漏，恳请指正。
 
 <figure>
     <div style="display: flex; flex-direction: column; align-items: stretch; gap: 0.25em;">
