@@ -4,7 +4,7 @@ title: 漫步钱塘，其六：中国水利博物馆（中国水博览园）
 date: 2026-12-02T18:38:40+08:00
 lang: zh-Hans
 description: >-
-    Lorem ipsum dolor
+    在雨中参观水利博物馆，大概也算是非常应景的巧合了吧。
 tags: topic:misc non-technical
 ---
 
